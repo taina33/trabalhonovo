@@ -1,0 +1,23 @@
+.logo{
+    width: 200px;
+    height: 200px;
+}
+.slide img{
+   
+   height:750px;
+}
+.card img{
+    width: auto;
+    height: 260px;
+}
+.card {
+   padding: 50px;
+    text-align:center;
+    width: 200px
+}
+.x img{
+    width: 500px;
+    height: 500px;
+   
+
+}
